@@ -59,5 +59,3 @@ Special place to upgrade luck for crates
 * Jobs and skill progression
 * Equipment / parts upgrade system
 * More features to be added later 🙂
-
-***
