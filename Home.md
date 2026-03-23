@@ -1,3 +1,3 @@
 # Tech Labs
 
-## [Game Design Document (GDD)](Tech_Lab_GDD)
+## [Game Design Document (GDD)](TechLabGDD)
