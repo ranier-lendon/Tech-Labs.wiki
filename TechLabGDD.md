@@ -27,17 +27,15 @@ Players build and upgrade computers, manage mining rigs, complete jobs, trade, a
 
 ### Equipment
 * Main computer + parts system
-* Example parts: GPU, CPU, RAM, SSD, HDD, Cooling, Network Card
+* Example parts: GPU, CPU, RAM, SSD, HDD, Motherboard, PSU, Case
 * Parts improve mining, job efficiency, and unlock new systems
 
-### Market – Crates
-* Gacha system to get computers or parts
-* Computer Crate → full prebuilt rigs
-* Mutation Crate → chance for rare/unique upgrades
-* Individual Computer Crate → specific parts (RAM, SSD, etc.)
+### Package
+* Gacha system to get parts
+* Tiers (Standard, Bronze, Silver, Gold, Platinum)
 
-### Witch Market
-Special place to upgrade luck for crates
+### Dark Web
+* Special market to buy special items
 
 ### Jobs
 * Background / assignable jobs for main computer or rigs:
